@@ -48,7 +48,7 @@ function App() {
           <span><strong>MBH TECHNOLOGY</strong><small>IT & Telecom Solutions</small></span>
         </a>
         <nav className={menuOpen ? "nav nav--open" : "nav"} aria-label="Main navigation">
-          <a href="#home" onClick={closeMenu}>Home</a><a href="#services" onClick={closeMenu}>Services</a><a href="#about" onClick={closeMenu}>About</a><a href="/portfolio/" onClick={closeMenu}>Portfolio</a><a href="/vendors/" onClick={closeMenu}>Vendors</a><a href="#apps" onClick={closeMenu}>Service App</a><a href="#contact" onClick={closeMenu}>Contact</a>
+          <a href="#home" onClick={closeMenu}>Home</a><a href="#services" onClick={closeMenu}>Services</a><a href="#about" onClick={closeMenu}>About</a><a href="/portfolio/" onClick={closeMenu}>Portfolio</a><a href="/guides/" onClick={closeMenu}>Guides</a><a href="/vendors/" onClick={closeMenu}>Vendors</a><a href="#apps" onClick={closeMenu}>Service App</a><a href="#contact" onClick={closeMenu}>Contact</a>
           <a className="nav-cta" href="/app/quotation/">Get a Quote <ArrowRight size={16} /></a>
         </nav>
         <button className="menu-button" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle menu">{menuOpen ? <X /> : <Menu />}</button>
@@ -92,7 +92,7 @@ function App() {
         <section className="contact-section" id="contact"><div className="contact-copy"><span className="section-kicker">Start a conversation</span><h2>Have a site, network or security challenge?</h2><p>Tell us what you need. Our engineering team will help plan the right solution.</p></div><div className="contact-actions"><a className="button button-silver" href="https://wa.me/923145802313" target="_blank" rel="noreferrer">WhatsApp MBH <ArrowRight size={18} /></a><a className="contact-email" href="mailto:Ramiz1987@gmail.com">Ramiz1987@gmail.com</a></div></section>
       </main>
 
-      <footer className="footer"><div className="footer-brand"><img src="/app/mbh-official-icon-2026.png" alt="MBH" /><span><strong>MBH TECHNOLOGY</strong><small>IT & Telecom Solutions · Pakistan</small></span></div><div className="footer-links"><a href="#services">Services</a><a href="/portfolio/">Portfolio</a><a href="/vendors/">Vendors</a><a href="/app/">Customer App</a><a href="/app/installer/">Installer Portal</a></div><p>© {new Date().getFullYear()} MBH Technology Pakistan. All rights reserved.</p></footer>
+      <footer className="footer"><div className="footer-brand"><img src="/app/mbh-official-icon-2026.png" alt="MBH" /><span><strong>MBH TECHNOLOGY</strong><small>IT & Telecom Solutions · Pakistan</small></span></div><div className="footer-links"><a href="#services">Services</a><a href="/guides/">Guides</a><a href="/portfolio/">Portfolio</a><a href="/vendors/">Vendors</a><a href="/app/">Customer App</a><a href="/app/installer/">Installer Portal</a></div><p>© {new Date().getFullYear()} MBH Technology Pakistan. All rights reserved.</p></footer>
     </div>
   );
 }
